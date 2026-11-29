@@ -3,9 +3,9 @@
 The site is published with GitHub Pages from the `pages` branch.
 
 The Sonacella Station Cards Edge extension has a separate policy at
-`station-cards/privacy.html`, linked from the footer. Its ready-to-host source
-comes from the extension's reviewed store kit; keep it separate from the
-Android app policy at `privacy.html`.
+`station-cards/privacy.html`, linked from the footer. Use the policy text from
+`privacy.html` in the published extension ZIP and retain the site stylesheet.
+The Android app policy lives at `privacy.html`.
 
 ## Page structure
 
