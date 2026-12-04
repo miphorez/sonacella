@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonacella MP3 — Google Drive Privacy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 46rem; margin: auto; padding: 2rem 1.25rem 3rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 1.75rem; font-size: 1.25rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Sonacella MP3 — Google Drive Privacy</h1>
+  <p>This notice covers Google Drive in the Sonacella Edge extension and its Windows helper. Connecting Drive is optional. Local downloads are available without signing in to Google.</p>
+
+  <h2>When you connect Google Drive</h2>
+  <p>Google handles sign-in in your browser. The helper requests the <code>drive.file</code> permission to create Drive files and manage files used with this companion. The helper obtains your Google Drive email address or display name to show which account is connected in the Edge popup. It uses a hash of the Drive account identifier to keep uploads for different accounts separate.</p>
+
+  <h2>When you upload a pair</h2>
+  <p>The helper sends the chosen MP3, its matching timing file and the information needed to organize and verify the upload directly from your PC to Google Drive. The maintainer receives no copy. Private uploads for Sonacella Lab also create a small file that identifies the completed pair so Lab can import it. When you confirm <strong>Create public pair link</strong>, the helper makes the pair folder readable and downloadable by anyone with the link after both files are verified.</p>
+
+  <h2>Storage and your choices</h2>
+  <p>Windows protects the connection tokens in your local user profile. The extension receives the account label and upload status from the helper. Local job history stores file references, upload results and the information needed to resume interrupted uploads. The companion uses Google data to provide these features.</p>
+  <p><strong>Disconnect Drive</strong> removes stored tokens from the helper. You can also revoke access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Manage uploaded files and change their sharing permissions in Google Drive. Disconnecting leaves those files and permissions in place. Local recordings and their timing files stay in the output folder until you remove them.</p>
+
+  <h2>Google data policy</h2>
+  <p>Sonacella MP3's use of information received from Google Workspace APIs follows the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace API User Data and Developer Policy</a>, including its Limited Use requirements.</p>
+  <p>For privacy questions, use the maintainer's contact in the <a href="https://miphorez.github.io/sonacella/privacy.html">Sonacella privacy policy</a>.</p>
+</main>
+</body>
+</html>
