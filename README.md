@@ -36,7 +36,7 @@ The Android app policy lives at `privacy.html`.
   `discover/`. The collections page shows one theme and one station at a time.
   Each card exposes a single-station catalog JSON and an optional QR for the
   same station. Each theme can also copy or download the entire collection. Keep
-  the cards, QR codes and files in `discover/collections/` in sync. The Edge extension instructions
+  the cards, QR codes and files in `discover/collections/` in sync. The Edge extension download and description
   are at `discover/#extension`.
 - `carousel.js` drives the feature and release carousels. The release carousel
   shows one release at a time, newest first, with Newer/Older buttons,
@@ -52,11 +52,10 @@ The Android app policy lives at `privacy.html`.
 - Sonacella 1.0.9 includes the station QR import promo (`j-g4IMO2Xp0`) with
   a local poster extracted from the approved final video. It uses the same
   click-to-play behavior and YouTube fallback link as the other release videos.
-- The Station Cards section links to the public browser-extension user ZIP,
-  installation/update instructions and SHA-256 in this repository's GitHub
-  Releases. Keep its preview/manual-install status distinct from Android app
-  availability and Edge Add-ons. Extension news belongs above older release
-  entries and must identify the browser extension explicitly.
+- The Edge extension section links to the Windows x64 companion ZIP and its
+  SHA-256 in this repository's GitHub Releases. The ZIP includes manual installation
+  instructions and Google Drive setup. Keep its manual Edge installation distinct
+  from Android app availability and Edge Add-ons.
 - The video initially displays the local `assets/promo-poster.jpg` cover. `video.js`
   creates the YouTube player only after the visitor activates the cover. There is no
   player, video playback or YouTube request on page load. Without JavaScript, the
