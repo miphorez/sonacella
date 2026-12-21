@@ -17,12 +17,19 @@ The Android app policy lives at `privacy.html`.
   The official Telegram channel is `https://t.me/sonacella`; the chat for station
   cards, questions and discoveries is `https://t.me/SonacellaChat`.
   Permanent refers to its content role; it does not stick to the viewport on scroll.
-- The feature carousel shows Radio, MP3 and Chapters one at a time. Its position
-  indicator starts with “A place for every mood”. Keep card IDs aligned with the
+- Sonacella Guides (`#features`) opens on `#share-radio`, followed by Radio,
+  MP3 and Chapters. Keep card IDs aligned with the
   header links so direct links select the corresponding card. Each card keeps
   its own screenshot gallery.
   Add future feature cards inside the same carousel with a unique ID and a
   `data-carousel-slide` attribute.
+  For a step-by-step guide, use a `data-gallery data-guide` figure with linked
+  4:5 images, descriptive alt text and short captions. Use only public-safe
+  device captures. The first guide uses Sonacella Standard on a Galaxy A30.
+  Check arrows, horizontal swipes, keyboard navigation and full-size links.
+  Changing steps must leave the parent card selected. Without JavaScript all
+  steps remain visible in order. Keep the station request link pointed at
+  the community chat.
 - Add new releases above older entries in the Releases section. Keep screenshots
   in `assets/releases/<version>/` so the main feature galleries can stay stable.
 - The independent `#station-collection` section presents collection promos in a

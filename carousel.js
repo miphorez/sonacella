@@ -68,7 +68,7 @@ for (const carousel of document.querySelectorAll("[data-carousel]")) {
   carousel.addEventListener("touchstart", (event) => {
     touchStart = null;
     if (event.touches.length !== 1 || !event.target.closest("[data-carousel-slide]")) return;
-    if (event.target.closest("a, button, iframe, input, textarea, select")) return;
+    if (event.target.closest("a, button, iframe, input, textarea, select, [data-guide]")) return;
     const touch = event.touches[0];
     touchStart = { x: touch.clientX, y: touch.clientY };
   }, { passive: true });
