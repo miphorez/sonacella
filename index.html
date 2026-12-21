@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#111a15">
   <title>Sonacella — Internet Radio &amp; MP3 Player for Android</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=radio-guide">
+  <link rel="stylesheet" href="style.css?v=guide-player-buttons">
   <script src="gallery.js?v=radio-guide" defer></script>
   <script src="video.js?v=collection-videos" defer></script>
   <script src="carousel.js?v=radio-guide" defer></script>
@@ -137,9 +137,13 @@
             <img loading="lazy" src="assets/guides/share-radio/07.jpg" width="1080" height="1350" alt="If the station won’t import, send its name and page link to t.me/SonacellaChat and ask us to add Share support.">
           </a>
           <figcaption class="gallery-controls">
-            <button type="button" data-step="-1" aria-label="Previous slide" hidden>←</button>
+            <button type="button" data-step="-1" aria-label="Previous slide" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><use href="#track-skip"/></svg>
+            </button>
             <span class="gallery-caption" data-caption-live aria-live="polite"></span>
-            <button type="button" data-step="1" aria-label="Next slide" hidden>→</button>
+            <button type="button" data-step="1" aria-label="Next slide" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><use href="#track-skip"/></svg>
+            </button>
           </figcaption>
         </figure>
       </article>

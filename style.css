@@ -194,7 +194,6 @@ h1 em { color: var(--gold); font-weight: inherit; }
 .guide-steps { width: min(100%, 416px); justify-self: center; }
 .guide-steps a { display: block; border-radius: 12px; overflow: hidden; }
 .guide-steps img { width: 100%; height: auto; }
-.guide-steps .gallery-controls button { font-size: 22px; }
 .guide-steps .gallery-caption { font-size: 14px; }
 .guide-steps:not(.ready) a + a { margin-top: 16px; }
 .guide-steps:not(.ready) figcaption, .guide-steps.ready a:not(.is-current) { display: none; }
